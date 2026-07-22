@@ -1,0 +1,8 @@
+stages:
+  convert:
+    cmd: python stages/convert.py
+    deps: [stages/convert.py, .bb/dependencies.txt]
+    outs: [brick/envichem-finland-rdf.nt]
+    metrics:
+      - reports/source-coverage.json:
+          cache: false

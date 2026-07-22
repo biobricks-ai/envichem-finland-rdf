@@ -1,0 +1,36 @@
+{
+  "counts": {
+    "blank_nodes": 0,
+    "classes": 4,
+    "identifier_subjects": 0,
+    "labeled_typed_subjects": 28075,
+    "linked_identifier_subjects": 0,
+    "measurements": 22858,
+    "measurements_with_units": 22858,
+    "predicates": 13,
+    "provenance_subjects": 22858,
+    "subjects": 28076,
+    "triples": 232534,
+    "typed_subjects": 28075
+  },
+  "findings": [],
+  "inputs": [
+    "brick/envichem-finland-rdf.nt"
+  ],
+  "metrics": {
+    "blank_node_ratio": 0.0,
+    "measurement_without_unit_ratio": 0.0,
+    "novel_class_ratio": 0.0,
+    "novel_predicate_ratio": 0.0,
+    "unlabeled_typed_ratio": 0.0,
+    "unlinked_identifier_ratio": 0.0,
+    "untyped_subject_ratio": 3.6e-05
+  },
+  "passed": true,
+  "schema_version": 1,
+  "score": 100.0,
+  "vocabulary": {
+    "novel_classes": [],
+    "novel_predicates": []
+  }
+}

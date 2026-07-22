@@ -1,0 +1,9 @@
+[project]
+name="envichem-finland-rdf"
+version="0.1.0"
+requires-python=">=3.11"
+dependencies=["pandas>=2.2","pyarrow>=17","rdflib>=7"]
+[dependency-groups]
+dev=["pytest>=8"]
+[tool.pytest.ini_options]
+pythonpath=["."]

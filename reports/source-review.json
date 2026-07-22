@@ -1,0 +1,9 @@
+{
+  "decision":"distinct-source-reported-environmental-properties-graph",
+  "license":"CC BY 4.0",
+  "license_evidence":"SYKE's authoritative Use license and responsibilities page states that open data distributed by SYKE is CC BY 4.0; attribution must name Finnish Environment Institute (Syke) and the dataset. No dataset-specific restriction was found.",
+  "source":"Finnish Environment Institute (Syke), Data Bank of Environmental Properties of Chemicals / Kemikaalien ympäristötietorekisteri",
+  "evidence_separation":{"experimental":"Only cells with explicit test/study/measurement/method language.","modeled":"Cells with explicit estimate/calculation/prediction/model language.","mixed":"Cells containing both remain mixed.","bare_values":"source-reported method unspecified; never silently asserted experimental"},
+  "context":"Every nonempty property cell retains its original text, source field/endpoint, column-encoded unit where present, evidence role and SYKE provenance. Text often embeds organism, method, environmental medium, conditions and references.",
+  "overlap":{"comptox_cas":2220,"adore_chemical_cas":1423,"adore_ecotox_cas":1081,"decision":"Not an alias: EnviChem includes 132 property/narrative fields spanning fate, physicochemical, mammalian and ecological evidence with source-specific context."}
+}

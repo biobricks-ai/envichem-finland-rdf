@@ -1,0 +1,24 @@
+{
+  "source_rows": 2548,
+  "source_columns": 137,
+  "source_nonempty_cells": 36099,
+  "property_assertions": 22858,
+  "evidence_roles": {
+    "source-reported value; evidence method unspecified": 19031,
+    "explicitly experimental/measured source narrative": 2543,
+    "explicitly modeled/estimated value": 1000,
+    "mixed experimental and modeled source narrative": 284
+  },
+  "identified_rows": 2548,
+  "n_hexane_rows": 1,
+  "record_count_coverage": 1.0,
+  "identifier_coverage": 1.0,
+  "field_disposition_coverage": 1.0,
+  "overlap": {
+    "comptox_cas": 2220,
+    "adore_chemical_cas": 1423,
+    "adore_ecotox_cas": 1081
+  },
+  "modeling_policy": "Only values with explicit experimental markers are labeled experimental; modeled markers are labeled modeled, mixed cells remain mixed, and bare values remain method-unspecified. Original source text is preserved verbatim.",
+  "triples": 232534
+}
